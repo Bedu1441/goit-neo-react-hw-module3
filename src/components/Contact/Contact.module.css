@@ -1,0 +1,36 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.info {
+  min-width: 0;
+}
+
+.name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.number {
+  margin: 2px 0 0;
+  color: #4b5563;
+}
+
+.btn {
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
